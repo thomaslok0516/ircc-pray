@@ -72,7 +72,7 @@ function App() {
   }, []);
 
   return <>
-    <audio ref={audio} src="/assets/o-canada.ogg" loop preload="metadata" onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)} onError={() => { setPlaying(false); setMusicError(true); }}/>
+    <audio ref={audio} src="assets/o-canada.ogg" loop preload="metadata" onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)} onError={() => { setPlaying(false); setMusicError(true); }}/>
 <div className="flag-shrine"><div className="flag-frame"><div className="canada-flag" role="img" aria-label="加拿大国旗"><i/><span><Maple/></span><i/></div></div><span className="shrine-line"/></div>
     <header className="header">
 

@@ -1,39 +1,39 @@
 {
   "frames": [
     {
-      "src": "/assets/prayer-incense.png",
+      "src": "assets/prayer-incense.png",
       "label": "直身"
     },
     {
-      "src": "/assets/prayer-bow-05.png",
+      "src": "assets/prayer-bow-05.png",
       "label": "起拜"
     },
     {
-      "src": "/assets/prayer-bow-10.png",
+      "src": "assets/prayer-bow-10.png",
       "label": "微俯身"
     },
     {
-      "src": "/assets/prayer-bow-20.png",
+      "src": "assets/prayer-bow-20.png",
       "label": "轻俯身"
     },
     {
-      "src": "/assets/prayer-bow-30.png",
+      "src": "assets/prayer-bow-30.png",
       "label": "继续俯身"
     },
     {
-      "src": "/assets/prayer-bow-40.png",
+      "src": "assets/prayer-bow-40.png",
       "label": "半拜"
     },
     {
-      "src": "/assets/prayer-bow-52.png",
+      "src": "assets/prayer-bow-52.png",
       "label": "渐入深拜"
     },
     {
-      "src": "/assets/prayer-bow-60.png",
+      "src": "assets/prayer-bow-60.png",
       "label": "接近深拜"
     },
     {
-      "src": "/assets/prayer-bow-65.png",
+      "src": "assets/prayer-bow-65.png",
       "label": "深拜"
     }
   ]
