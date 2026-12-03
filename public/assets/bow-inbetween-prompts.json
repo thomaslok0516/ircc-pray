@@ -1,0 +1,56 @@
+{
+  "tool": "built-in image_gen",
+  "description": "Five additional anatomically redrawn in-between frames, each conditioned on two neighboring endpoint poses.",
+  "prompts": [
+    {
+      "key": "10",
+      "filename": "prayer-bow-10.png",
+      "references": [
+        "prayer-incense.png",
+        "prayer-bow-20.png"
+      ],
+      "detail": "Target between upright and first bow: head hair top approximately x=310,y=170. Slight forward inclination, distinctly less bent than Image 2. Preserve the long body and seated hips. Incense and both hands move slightly down and left from Image 1.",
+      "prompt": "Use case: identity-preserve pose edit. Produce ONE new in-between animation frame using TWO supplied endpoint images of the same kneeling woman. Image 1 is the earlier pose; image 2 is the later pose. The requested output is exactly halfway between their anatomical poses, NOT a blend/double exposure, NOT a collage, and NOT either endpoint copied unchanged. Redraw crisp unified anatomy, exactly one head, two hands and THREE incense sticks. Keep identical red Chinese jacket, brown low bun, sage-green folded trousers, grey shoes, warm dark outlines and cel-shaded illustration. Same 3/4 rear camera facing LEFT, same character scale, same 1024x1536 portrait canvas. FIX ground baseline y=1470 and lower legs/shoes to the identical endpoint locations; no camera change, no auto-crop, no auto-centering, no zoom. Interpolate the head, shoulder, elbow, hand and incense position halfway between both inputs, with realistic waist flexion. Preserve three incense sticks with subtle glowing tips and little smoke, held in both hands near forehead, no flags. Full silhouette inside canvas. Actual transparent RGBA background, no floor, no shadow, no ambient colored haze, no text. Empty upper canvas must stay transparent. This must be a new anatomically coherent intermediate drawing, not optical image mixing.\nTarget between upright and first bow: head hair top approximately x=310,y=170. Slight forward inclination, distinctly less bent than Image 2. Preserve the long body and seated hips. Incense and both hands move slightly down and left from Image 1."
+    },
+    {
+      "key": "30",
+      "filename": "prayer-bow-30.png",
+      "references": [
+        "prayer-bow-20.png",
+        "prayer-bow-40.png"
+      ],
+      "detail": "Target between the two light/half bow endpoints: top-left of head hair approximately x=185,y=270. Head tilt, neck and shoulder position strictly intermediate. This is a subtle in-between, not a deeper bow. Preserve jacket silhouette and leg registration.",
+      "prompt": "Use case: identity-preserve pose edit. Produce ONE new in-between animation frame using TWO supplied endpoint images of the same kneeling woman. Image 1 is the earlier pose; image 2 is the later pose. The requested output is exactly halfway between their anatomical poses, NOT a blend/double exposure, NOT a collage, and NOT either endpoint copied unchanged. Redraw crisp unified anatomy, exactly one head, two hands and THREE incense sticks. Keep identical red Chinese jacket, brown low bun, sage-green folded trousers, grey shoes, warm dark outlines and cel-shaded illustration. Same 3/4 rear camera facing LEFT, same character scale, same 1024x1536 portrait canvas. FIX ground baseline y=1470 and lower legs/shoes to the identical endpoint locations; no camera change, no auto-crop, no auto-centering, no zoom. Interpolate the head, shoulder, elbow, hand and incense position halfway between both inputs, with realistic waist flexion. Preserve three incense sticks with subtle glowing tips and little smoke, held in both hands near forehead, no flags. Full silhouette inside canvas. Actual transparent RGBA background, no floor, no shadow, no ambient colored haze, no text. Empty upper canvas must stay transparent. This must be a new anatomically coherent intermediate drawing, not optical image mixing.\nTarget between the two light/half bow endpoints: top-left of head hair approximately x=185,y=270. Head tilt, neck and shoulder position strictly intermediate. This is a subtle in-between, not a deeper bow. Preserve jacket silhouette and leg registration."
+    },
+    {
+      "key": "52",
+      "filename": "prayer-bow-52.png",
+      "references": [
+        "prayer-bow-40.png",
+        "prayer-bow-65.png"
+      ],
+      "detail": "Target halfway into deep bow: top-left of head hair approximately x=135,y=410. More bent and lower than Image 1, but NOT as low as Image 2. Head, bun, shoulders, hands and incense at halfway vertical positions. Lower abdomen transitions naturally into stationary folded legs.",
+      "prompt": "Use case: identity-preserve pose edit. Produce ONE new in-between animation frame using TWO supplied endpoint images of the same kneeling woman. Image 1 is the earlier pose; image 2 is the later pose. The requested output is exactly halfway between their anatomical poses, NOT a blend/double exposure, NOT a collage, and NOT either endpoint copied unchanged. Redraw crisp unified anatomy, exactly one head, two hands and THREE incense sticks. Keep identical red Chinese jacket, brown low bun, sage-green folded trousers, grey shoes, warm dark outlines and cel-shaded illustration. Same 3/4 rear camera facing LEFT, same character scale, same 1024x1536 portrait canvas. FIX ground baseline y=1470 and lower legs/shoes to the identical endpoint locations; no camera change, no auto-crop, no auto-centering, no zoom. Interpolate the head, shoulder, elbow, hand and incense position halfway between both inputs, with realistic waist flexion. Preserve three incense sticks with subtle glowing tips and little smoke, held in both hands near forehead, no flags. Full silhouette inside canvas. Actual transparent RGBA background, no floor, no shadow, no ambient colored haze, no text. Empty upper canvas must stay transparent. This must be a new anatomically coherent intermediate drawing, not optical image mixing.\nTarget halfway into deep bow: top-left of head hair approximately x=135,y=410. More bent and lower than Image 1, but NOT as low as Image 2. Head, bun, shoulders, hands and incense at halfway vertical positions. Lower abdomen transitions naturally into stationary folded legs."
+    },
+    {
+      "key": "05",
+      "filename": "prayer-bow-05.png",
+      "refs": [
+        "/Users/luojunhui/Documents/self-project/ircc/mvp/public/assets/prayer-incense.png",
+        "/Users/luojunhui/.codex/generated_images/01a23c52-fae5-71f2-946f-07234d4df459/exec-169cb0e9-4766-43a8-ac2c-89b299b2f77a.png"
+      ],
+      "detail": "Very first micro-bow, halfway between upright image 1 and slightly bent image 2. Do NOT bow as far as image 2. Top of hair MUST be near y=150, left edge near x=335. Head and hands gently begin moving down-left; torso stays nearly upright. Keep original head orientation much closer to first image.",
+      "prompt": "Use case: identity-preserve animation in-between. Output ONE new unified drawing, NOT a blend, no double exposure. Two images are sequential endpoint poses of the SAME woman; draw the halfway pose. Exact same 1024x1536 portrait canvas, RGBA actual transparency, same scale and camera 3/4 rear facing LEFT. Match character identity, brown bun, red Chinese jacket, sage green trousers, gray shoes, clean dark outlines and cel shading. Exactly three incense sticks in two hands, little red tips and subtle smoke. Freeze lower legs/shoes and ground baseline y=1470 exactly as both input frames. No whole-image rotation, no zoom, no auto-centering. Empty space above head stays transparent. No flag, no text, no background, no ambient haze, no shadow. Very first micro-bow, halfway between upright image 1 and slightly bent image 2. Do NOT bow as far as image 2. Top of hair MUST be near y=150, left edge near x=335. Head and hands gently begin moving down-left; torso stays nearly upright. Keep original head orientation much closer to first image."
+    },
+    {
+      "key": "60",
+      "filename": "prayer-bow-60.png",
+      "refs": [
+        "/Users/luojunhui/.codex/generated_images/01a23c52-fae5-71f2-946f-07234d4df459/exec-4a1352b9-77ee-4c1c-a0c1-684e093c2126.png",
+        "/Users/luojunhui/Documents/self-project/ircc/mvp/public/assets/prayer-bow-65.png"
+      ],
+      "detail": "Almost deepest bow, exactly midway between both supplied endpoint poses. Top of hair near y=445, left edge near x=120, hands in front of forehead near y=780. Clearly lower than image 1 and higher than image 2. Arms bend naturally as torso approaches horizontal.",
+      "prompt": "Use case: identity-preserve animation in-between. Output ONE new unified drawing, NOT a blend, no double exposure. Two images are sequential endpoint poses of the SAME woman; draw the halfway pose. Exact same 1024x1536 portrait canvas, RGBA actual transparency, same scale and camera 3/4 rear facing LEFT. Match character identity, brown bun, red Chinese jacket, sage green trousers, gray shoes, clean dark outlines and cel shading. Exactly three incense sticks in two hands, little red tips and subtle smoke. Freeze lower legs/shoes and ground baseline y=1470 exactly as both input frames. No whole-image rotation, no zoom, no auto-centering. Empty space above head stays transparent. No flag, no text, no background, no ambient haze, no shadow. Almost deepest bow, exactly midway between both supplied endpoint poses. Top of hair near y=445, left edge near x=120, hands in front of forehead near y=780. Clearly lower than image 1 and higher than image 2. Arms bend naturally as torso approaches horizontal."
+    }
+  ]
+}
