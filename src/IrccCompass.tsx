@@ -13,7 +13,17 @@ function bearingToIrcc({ latitude, longitude, accuracy }: GeolocationCoordinates
   const y = Math.sin(delta) * Math.cos(to);
   const dot = Math.sin(from) * Math.sin(to) + Math.cos(from) * Math.cos(to) * Math.cos(delta);
   const distance = 6371000 * Math.atan2(Math.hypot(x, y), dot);
-  return distance <= Math.max(accuracy, 25) ? null : normalize(Math.atan2(y, x) / radians);
+  if (distance <= Math.max(accuracy, 25)) return null;
+
+  // Use the straight line on a north-up Web Mercator map, taking the nearer
+  // copy of the destination across the date line.
+  const projectedLatitude = (degrees: number) => {
+    const clamped = Math.max(-85.05112878, Math.min(85.05112878, degrees));
+    return Math.asinh(Math.tan(clamped * radians));
+  };
+  const east = (normalize(target.longitude - longitude + 180) - 180) * radians;
+  const north = projectedLatitude(target.latitude) - projectedLatitude(latitude);
+  return normalize(Math.atan2(east, north) / radians);
 }
 
 type CompassEvent = DeviceOrientationEvent & {
@@ -171,7 +181,7 @@ export function IrccCompass() {
     </button>
     <div role="status" className="text-left text-xs leading-relaxed text-[#4e6046]">
       {message && <p>{message}</p>}
-      {bearing !== null && rotation === null && <p>真北顺时针约 {Math.round(bearing) % 360}°</p>}
+      {bearing !== null && rotation === null && <p>地图方位约 {Math.round(bearing) % 360}°</p>}
       {!message && bearing === null && !active && <p>需定位和朝向权限</p>}
     </div>
   </div>;
