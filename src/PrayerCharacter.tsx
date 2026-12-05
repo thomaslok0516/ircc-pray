@@ -60,9 +60,9 @@ export function PrayerCharacter({ run, onReady, onError, onStep, onComplete }: {
     frame = requestAnimationFrame(animate);
     return () => cancelAnimationFrame(frame);
   }, [run, ready, onStep, onComplete]);
-  return <span className="character-poses" aria-hidden="true">
-    {(!ready || lost) && <img className="character" src={sequence.frames[0].src} alt="" draggable="false"/>}
-    <canvas ref={canvas} className={`character character-canvas ${!ready || lost || fallback ? 'canvas-hidden' : ''}`}/>
-    <canvas ref={fallbackCanvas} className={`character character-canvas ${!ready || lost || !fallback ? 'canvas-hidden' : ''}`}/>
+  return <span className="pointer-events-none absolute inset-0 isolate drop-shadow-[0_5px_4px_#36452d08] motion-safe:transition-[filter] [@media(hover:hover)]:group-[:hover:not([aria-disabled=true])]:drop-shadow-[0_0_13px_#aebd8a55]" aria-hidden="true">
+    {(!ready || lost) && <img className="h-full w-full select-none object-contain" src={sequence.frames[0].src} alt="" draggable="false"/>}
+    <canvas ref={canvas} className={`absolute inset-0 block h-full w-full object-contain ${!ready || lost || fallback ? 'invisible' : ''}`}/>
+    <canvas ref={fallbackCanvas} className={`absolute inset-0 block h-full w-full object-contain ${!ready || lost || !fallback ? 'invisible' : ''}`}/>
   </span>;
 }

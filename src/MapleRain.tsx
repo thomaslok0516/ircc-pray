@@ -82,5 +82,5 @@ export function MapleRain() {
     };
   }, []);
 
-  return <canvas ref={canvas} className="maple-rain" aria-hidden="true"/>;
+  return <canvas ref={canvas} className="pointer-events-none fixed inset-0 z-30 h-full w-full motion-reduce:hidden" aria-hidden="true"/>;
 }
